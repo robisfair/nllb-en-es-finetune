@@ -7,6 +7,11 @@ tags:
 model-index:
 - name: nllb-en-es
   results: []
+language:
+- en
+- es
+metrics:
+- sacrebleu
 ---
 
 <!-- This model card has been generated automatically according to the information the Trainer had access to. You
@@ -20,17 +25,17 @@ It achieves the following results on the evaluation set:
 
 ## Model description
 
-More information needed
+This model is the first iteration of a larger fine-tuning series I'm developing for a NLP Pipeline that handles translations between English,
+Spanish, Amharic, and Uzbek. The base model is Facebook's No Language Left Behind, and was chosen for its inclusion of low-resource languages.
 
 ## Intended uses & limitations
 
-More information needed
+Text to Text Translation between English --> Spanish
 
-## Training and evaluation data
-
-More information needed
 
 ## Training procedure
+
+Trained on Google ColabPRO using an OPUS Books dataset, with High RAM and A100 GPU.
 
 ### Training hyperparameters
 
