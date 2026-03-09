@@ -7,11 +7,6 @@ tags:
 model-index:
 - name: nllb-en-es
   results: []
-language:
-- en
-- es
-metrics:
-- sacrebleu
 ---
 
 <!-- This model card has been generated automatically according to the information the Trainer had access to. You
@@ -21,21 +16,21 @@ should probably proofread and complete it, then remove this comment. -->
 
 This model is a fine-tuned version of [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M) on an unknown dataset.
 It achieves the following results on the evaluation set:
-- Loss: 0.0002
+- Loss: 1.7770
 
 ## Model description
 
-This model is the first iteration of a larger fine-tuning series I'm developing for a NLP Pipeline that handles translations between English,
-Spanish, Amharic, and Uzbek. The base model is Facebook's No Language Left Behind, and was chosen for its inclusion of low-resource languages.
+More information needed
 
 ## Intended uses & limitations
 
-Text to Text Translation between English --> Spanish
+More information needed
 
+## Training and evaluation data
+
+More information needed
 
 ## Training procedure
-
-Trained on Google ColabPRO using an OPUS Books dataset, with High RAM and A100 GPU.
 
 ### Training hyperparameters
 
@@ -52,7 +47,7 @@ The following hyperparameters were used during training:
 
 | Training Loss | Epoch | Step  | Validation Loss |
 |:-------------:|:-----:|:-----:|:---------------:|
-| 0.0037        | 1.0   | 18694 | 0.0002          |
+| 1.8802        | 1.0   | 18694 | 1.7770          |
 
 
 ### Framework versions
