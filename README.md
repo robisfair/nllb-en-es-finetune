@@ -7,6 +7,12 @@ tags:
 model-index:
 - name: nllb-en-es
   results: []
+language:
+- en
+- es
+metrics:
+- sacrebleu
+pipeline_tag: translation
 ---
 
 <!-- This model card has been generated automatically according to the information the Trainer had access to. You
