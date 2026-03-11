@@ -20,19 +20,30 @@ It achieves the following results on the evaluation set:
 
 ## Model description
 
-More information needed
+This model is the first iteration of a larger fine-tuning series I'm developing for a NLP Pipeline that handles translations between English,
+Spanish, Amharic, and Uzbek. The base model is Facebook's No Language Left Behind, and was chosen for its inclusion of low-resource languages.
 
 ## Intended uses & limitations
 
-More information needed
+Text to Text Translation between English --> Spanish
 
-## Training and evaluation data
+The intended use of this model is to handle bidirectional English-centric translation, but so far only one direction for a single pair has been developed.
 
-More information needed
+
 
 ## Training procedure
 
+Trained on Google ColabPRO using an OPUS Books dataset, with High RAM and A100 GPU.
+
 ### Training hyperparameters
+
+The following hyperparameters were used during training:
+- Transformers 5.0.0
+- Pytorch 2.10.0+cu128
+- Datasets 4.0.0
+- Tokenizers 0.22.2
+
+### More hyperparameters
 
 The following hyperparameters were used during training:
 - learning_rate: 2e-05
